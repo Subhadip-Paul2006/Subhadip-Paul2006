@@ -13,7 +13,7 @@ The scheduled workflow is intended to refresh every 30 minutes after it is on th
 
 ## Editing the village
 
-- The original banner, troop illustrations, symbols, league crests, and motion are editable SVGs under `assets/village/`. Images with paired `-still.svg` files have a reduced-motion alternative.
+- Town Hall, troop art, emblems, and motion live under `assets/village3d/`; see [Art sources and build notes](VILLAGE-ART.md). SVG console and stat cards remain under `assets/village/`.
 - Save the real Hyderabad photo under `assets/village/` and replace only the `photo-slot.svg` image reference in `README.md`.
 - Keep source and demo links separate. Do not add a demo link unless it works and actually represents the named project.
 - Verified contact links are kept together in both profile locations. The Discord label shows the verified username; no guessed profile link is used.

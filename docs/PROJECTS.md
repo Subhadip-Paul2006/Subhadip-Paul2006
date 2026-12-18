@@ -36,4 +36,4 @@ A collection of small desktop games and experiments, including Snake, Pong, and 
 
 [GitHub](https://github.com/Subhadip-Paul2006/Games-Using-Python)
 
-The art for each project is an original SVG in [`assets/village`](../assets/village/). Neither the fan art nor the technical stack implies affiliation with game studios or tool vendors.
+The project art is original 3D-style imagery with animated and still versions in [`assets/village3d`](../assets/village3d/). Neither the fan art nor the technical stack implies affiliation with game studios or tool vendors.
