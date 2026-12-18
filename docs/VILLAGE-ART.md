@@ -25,3 +25,14 @@ python scripts/build-village-art.py
 ```
 
 Inputs: [Town Hall scene and troop/prop atlases](../assets/village3d/source/). The renderer composes loops, static alternatives, labels, portraits, and crests from the checked-in scene sheets. The animated images themselves are static site assets and require no JavaScript inside the README.
+
+## Game-screen redesign
+
+The active README uses `assets/village-screens`, built by `python scripts/build-village-screens.py`
+with Pillow and DejaVu Sans. `screens.webp` is an original six-environment concept atlas;
+`hall-isolated.webp` is the separate hero building. The Town Hall never appears in a project
+card. Projects deliberately change environment, silhouette, color, character and framing.
+The rated skill fill and sprite position derive from the same per-frame endpoint. Unrated
+tracks are dotted and animate without implying a rating. Every screen has a reduced-motion
+render. Project cards are real GitHub links, with long descriptions available as text.
+No API key, official game sprite, or browser script is used by the README.
