@@ -1,608 +1,163 @@
-<!-- ========================================================= -->
-<!--                    SUBHADIP PAUL                          -->
-<!--        GitHub Profile README · Network × ML × Security    -->
-<!-- ========================================================= -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:161b22,100:0d1117&height=220&section=header&text=SUBHADIP%20PAUL&fontSize=58&fontColor=58a6ff&animation=fadeIn&fontAlignY=45&desc=NETWORKING%20%C2%B7%20MACHINE%20LEARNING%20%C2%B7%20SECURITY%20%C2%B7%20BUILDING&descSize=17&descColor=c9d1d9&descAlignY=68"/>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/village/village-gate-still.svg"><img src="assets/village/village-gate.svg" width="1000" alt="Town Hall: Subhadip Paul, third-year computer science student"></picture>
 
-<br>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/village/builder-console-still.svg"><img src="assets/village/builder-console.svg" width="1000" alt="Builder console: five coding mantras type and erase on a loop"></picture>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Computer+Science+Student;Networking+Enthusiast;Machine+Learning+Explorer;Agentic+AI+Builder;Security+Tool+Builder;Full-Stack+%2F+UI-UX+Craftsman;Hackathon+Builder;Learning+by+Building+%F0%9F%9A%80"/>
+[LinkedIn](https://www.linkedin.com/in/subhadip-paul-758759427/) · [X](https://x.com/annynomous06) · [Gmail](mailto:futurecareergoal@gmail.com) · [Discord: subh180606](https://support.discord.com/hc/en-us/articles/218344397-How-do-I-add-friends-on-Discord)
 
-<br><br>
-
-<a href="https://github.com/Subhadip-Paul2006">
-<img src="https://komarev.com/ghpvc/?username=Subhadip-Paul2006&style=for-the-badge&color=1f6feb&label=PROFILE+VIEWS"/>
-</a>
-&nbsp;
-<a href="https://github.com/Subhadip-Paul2006">
-<img src="https://img.shields.io/github/followers/Subhadip-Paul2006?style=for-the-badge&color=1f6feb&label=FOLLOWERS"/>
-</a>
-&nbsp;
-<a href="https://github.com/Subhadip-Paul2006?tab=repositories">
-<img src="https://img.shields.io/github/stars/Subhadip-Paul2006?style=for-the-badge&color=58a6ff&label=STARS"/>
-</a>
+[Player Profile](#player-profile) · [Active Quests](#active-quests) · [Village Showcase](#village-showcase) · [Clan War Log](#clan-war-log) · [Trophy Hall](#trophy-hall) · [Armory](#the-armory) · [Village Ledger](#village-ledger)
 
 </div>
 
-<br>
-
----
-
-# <samp>$ whoami</samp>
-
-<table width="100%">
-<tr>
-<td width="62%" valign="top">
-
-```text
-Name        : Subhadip Paul
-Role        : B.Tech CSE Student
-Location    : West Bengal, India
-
-Primary Focus
-────────────────────────────────────
-→ Computer Networking
-→ Databases
-→ Machine Learning
-→ Agentic AI
-→ Security Tools
-→ Frontend / UI-UX
-→ Backend / Systems
-→ Full-Stack Development
-
-Currently
-────────────────────────────────────
-→ Building
-→ Experimenting
-→ Learning
-→ Participating in Hackathons
-```
-
-I'm a Computer Science student who enjoys understanding how things work
-under the hood and then turning that understanding into something usable.
+## Player Profile
 
-My current interests sit around Networking, Databases, Machine Learning,
-Agentic AI, Security tooling, Frontend / UI-UX, and software engineering.
+I'm **Subhadip Paul**, a third-year computer science student at **NSHM Knowledge Campus**, based in **Kolkata, India**. I build agent workflows, design data and telemetry pipelines, and contribute fixes upstream. The part I like best is turning a hard-to-reproduce problem into something another developer can test.
 
-I like building small systems, experimenting with ideas, joining hackathons,
-and learning by actually shipping things.
+<img src="assets/village/github-stats.svg" width="830" alt="Public profile counters: repositories, pull requests and recent activity">
 
-</td>
-<td width="38%" align="center" valign="middle">
+[LinkedIn](https://www.linkedin.com/in/subhadip-paul-758759427/) · [X](https://x.com/annynomous06) · [Gmail](mailto:futurecareergoal@gmail.com) · [Discord: subh180606](https://support.discord.com/hc/en-us/articles/218344397-How-do-I-add-friends-on-Discord)
 
-<img src="https://user-images.githubusercontent.com/74038190/212257467-2b6f7d9d-1dd4-4c1d-b1e7-1a7dc4c3f6f0.gif" width="320"/>
+## Inventory Map
 
-<br><br>
+<img src="assets/village/languages.svg" width="830" alt="Language usage breakdown across owned public repositories, excluding forks">
 
-```
-SYSTEM STATUS
-──────────────────
-[ OK ] NETWORKING
-[ OK ] DATABASES
-[ OK ] ML
-[ OK ] AGENTIC AI
-[ OK ] SECURITY
-[ OK ] FRONTEND / UI-UX
-[ OK ] BUILDING
-[ OK ] LEARNING
-```
+The chart measures code bytes reported by GitHub, not hours worked or skill level. [How the numbers are counted](docs/VILLAGE-STATS.md).
 
-</td>
-</tr>
-</table>
+## Active Quests
 
-<samp>$ cat ~/focus.txt</samp>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/village/active-quests-still.svg"><img src="assets/village/active-quests.svg" width="830" alt="Agentic automation 90% and system design 85%, both self-assessed; six other roles are not rated"></picture>
 
-<div align="center">
+Agentic automation development and system design are my current priorities. I also work across databases, backend systems, frontend design, Android, defensive telemetry, and open-source testing. Percentages are self-assessments, not test results.
 
-| 🌐 Networking | 🗄️ Databases | 🤖 Machine Learning | 🕸️ Agentic AI | 🛡️ Security | 🎨 Frontend / UI-UX |
-|---|---|---|---|---|---|
-| TCP/IP | Schema Design | Data Analysis | Agent Workflows | Security Tools | Component Design |
-| HTTP / DNS | Query Optimization | ML Algorithms | Tool-Calling / RAG | Network Security | Interaction Design |
-| Sockets | SQL / NoSQL | Model Building | Multi-Agent Systems | Defensive Utilities | Design Systems |
-| Packet Analysis | Indexing & Perf | Prediction | LLM Orchestration | Security Experiments | Motion & Micro-UX |
+## Village Showcase
 
-</div>
+### DrishtiNet
 
-<br>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/village/drishtinet-still.svg"><img src="assets/village/drishtinet.svg" width="800" alt="DrishtiNet project illustration"></picture>
 
-<samp>$ ./current_focus</samp>
+Local-first network and endpoint security research: collect and review authorized telemetry, score anomalies locally, and keep evidence and review decisions traceable. My work spans protocol design, telemetry pipelines, and system architecture.
 
-```
-┌─────────────────────────────────────────────────────────────┐
-│                    CURRENT DEVELOPMENT                       │
-├─────────────────────────────────────────────────────────────┤
-│                                                               │
-│  🌐 NETWORKING        ███████████████████░░░                │
-│  🗄️ DATABASES         ████████████████░░░░░                │
-│  🤖 MACHINE LEARNING  █████████████████░░░░░                │
-│  🕸️ AGENTIC AI        █████████████████░░░░░                │
-│  🛡️ SECURITY TOOLS    ████████████████░░░░░                │
-│  🎨 FRONTEND / UI-UX  ██████████████████░░░                │
-│  ⚙️ BACKEND SYSTEMS   ███████████████░░░░░░                │
-│  🚀 HACKATHON BUILDS  ████████████████████                 │
-│                                                               │
-└─────────────────────────────────────────────────────────────┘
-```
+[GitHub](https://github.com/DrishtiNet/DrishtiNet) · [Web demo](https://drishti-net.vercel.app/)
 
-Building, breaking, learning, rebuilding.
+_The web demo is not a validation of the native research build._
 
-<samp>$ ls ~/projects</samp>
-<br>
+### SDAT Niriksha
 
-<table width="100%">
-<tr>
-<td width="49%" valign="top">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/village/sdat-still.svg"><img src="assets/village/sdat.svg" width="800" alt="SDAT Niriksha project illustration"></picture>
 
-**🛡️ Security Project**
+A Python CLI that audits whether system-design patterns are actually used in a codebase. It traces the evidence behind findings and turns them into reviewable architecture and remediation reports.
 
-**Project Name**
+[PyPI package](https://pypi.org/project/sdat-niriksha/)
 
-Short explanation of the problem this project solves.
+_Install with `pip install sdat-niriksha`._
 
-**What it does**
-- Security / network related functionality
-- Useful technical implementation
-- Practical experimentation
+### R3FLEX / Supply Chain Logistics
 
-`Python` `Networking` `Security`
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/village/r3flex-still.svg"><img src="assets/village/r3flex.svg" width="800" alt="R3FLEX / Supply Chain Logistics project illustration"></picture>
 
-<a href="#">
-<img src="https://img.shields.io/badge/-VIEW%20PROJECT-161b22?style=for-the-badge&logo=github&logoColor=58a6ff"/>
-</a>
+A supply-chain intelligence prototype that surfaces disruption signals, compares routing options, and presents proposed actions for review in a web dashboard.
 
-</td>
-<td width="2%"></td>
-<td width="49%" valign="top">
+[GitHub](https://github.com/Subhadip-Paul2006/Supply_Chain_Logistics)
 
-**🌐 Networking Project**
+### Phygital Trace
 
-**Project Name**
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/village/trace-still.svg"><img src="assets/village/trace.svg" width="800" alt="Phygital Trace project illustration"></picture>
 
-A project focused on understanding or working with networks.
+A team prototype for checking media provenance using capture metadata, device signals, and blockchain attestations. It verifies the evidence trail; it is not a universal AI-image detector.
 
-**What it does**
-- Network communication
-- Protocol / socket experimentation
-- Network analysis
+[Team repository](https://github.com/soumyachk101/Phygital-trace-done)
 
-`Python` `Sockets` `TCP/IP`
+### Games Using Python
 
-<a href="#">
-<img src="https://img.shields.io/badge/-VIEW%20PROJECT-161b22?style=for-the-badge&logo=github&logoColor=58a6ff"/>
-</a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/village/python-games-still.svg"><img src="assets/village/python-games.svg" width="800" alt="Games Using Python project illustration"></picture>
 
-</td>
-</tr>
-<tr><td colspan="3" height="18"></td></tr>
-<tr>
-<td width="49%" valign="top">
+A collection of small desktop games and experiments, including Snake, Pong, and Tic-Tac-Toe. Built to explore game loops, input handling, and UI with Pygame and Tkinter.
 
-**🤖 Machine Learning**
+[GitHub](https://github.com/Subhadip-Paul2006/Games-Using-Python)
 
-**Project Name**
+[Project field notes →](docs/PROJECTS.md)
 
-ML project focused on prediction, analysis or experimentation.
+## Clan War Log
 
-**What it does**
-- Data preprocessing
-- Feature engineering
-- Model training
-- Evaluation
+<img src="assets/village/clan-war-log.svg" width="830" alt="RagLeap Core, OpenFlow, and PQ Readiness: PRs opened and merged, linked issues resolved, and contributions">
 
-`Python` `NumPy` `Pandas` `Scikit-learn`
+[1. RagLeap Core](https://github.com/ragleap/ragleap-core) · [2. OpenFlow](https://github.com/ali0786mehdi/OpenFlow) · [3. PQ Readiness](https://github.com/FarukValjevac/pq-readiness)
 
-<a href="#">
-<img src="https://img.shields.io/badge/-VIEW%20PROJECT-161b22?style=for-the-badge&logo=github&logoColor=58a6ff"/>
-</a>
+[Selected merged work and counting rules →](docs/OPEN-SOURCE.md)
 
-</td>
-<td width="2%"></td>
-<td width="49%" valign="top">
+## Trophy Hall
 
-**⚙️ Developer Tool**
+### Legend League · Hyderabad Regional Finalist
 
-**Project Name**
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/village/crest-legend-still.svg"><img src="assets/village/crest-legend.svg" width="48" alt="Legend League crest"></picture>
 
-A utility/tool built to solve a practical developer problem.
+Startup Buildathon India 2026, organized by Google DeepMind, Google Cloud, and nasscom. Our team presented DrishtiNet, a local-first network-security project.
 
-**What it does**
-- Automation
-- CLI / backend functionality
-- Developer workflow improvement
+[Event](https://startupbuildathon.com/) · [Project](https://github.com/DrishtiNet/DrishtiNet)
 
-`Python` `Node.js` `Git`
+<img src="assets/village/photo-slot.svg" width="830" alt="Placeholder for the Hyderabad regional showcase photograph">
 
-<a href="#">
-<img src="https://img.shields.io/badge/-VIEW%20PROJECT-161b22?style=for-the-badge&logo=github&logoColor=58a6ff"/>
-</a>
+### Titan League · MLH Hacktoberfest Hack Day Winner
 
-</td>
-</tr>
-<tr><td colspan="3" height="18"></td></tr>
-<tr>
-<td width="49%" valign="top">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/village/crest-titan-still.svg"><img src="assets/village/crest-titan.svg" width="48" alt="Titan League crest"></picture>
 
-**🕸️ Agentic AI Project**
+SDAT Niriksha, a codebase audit tool that checks architectural claims against implementation evidence.
 
-**Project Name**
+[SDAT Niriksha on PyPI](https://pypi.org/project/sdat-niriksha/)
 
-An agent-based system that plans, calls tools, and completes multi-step tasks.
+### Champion League · MLH Hacktoberfest Hack Day Winner
 
-**What it does**
-- Tool-calling / function orchestration
-- Multi-step reasoning & planning
-- RAG / memory integration
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/village/crest-champion-still.svg"><img src="assets/village/crest-champion.svg" width="48" alt="Champion League crest"></picture>
 
-`Python` `LangGraph` `FastAPI` `MCP`
+Samanvaya Sūtra, a local control plane for coding agents with explicit boundaries and an auditable record of tool use.
 
-<a href="#">
-<img src="https://img.shields.io/badge/-VIEW%20PROJECT-161b22?style=for-the-badge&logo=github&logoColor=58a6ff"/>
-</a>
+[Hacktoberfest AOT repo](https://github.com/Subhadip-Paul2006/Hacktoberfest-AOT)
 
-</td>
-<td width="2%"></td>
-<td width="49%" valign="top">
+### Master League · FusioniX ’26 Track Joint Winner
 
-**🎨 Frontend / UI-UX Project**
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/village/crest-master-still.svg"><img src="assets/village/crest-master.svg" width="48" alt="Master League crest"></picture>
 
-**Project Name**
+Credow, a prototype for corporate spending credits on Algorand. It uses x402 and explores earning on idle credits. Joint winner of the Algorand Technologies x402-powered Application Track.
 
-A polished, user-focused interface built with attention to interaction detail.
+[Team repository](https://github.com/soumyachk101/Credow)
 
-**What it does**
-- Responsive component design
-- Design-system driven UI
-- Motion & micro-interactions
+## The Armory
 
-`React` `Next.js` `Tailwind` `Framer Motion`
+### Programming languages
 
-<a href="#">
-<img src="https://img.shields.io/badge/-VIEW%20PROJECT-161b22?style=for-the-badge&logo=github&logoColor=58a6ff"/>
-</a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/village/runes-still.svg"><img src="assets/village/runes.svg" width="46" alt="Programming languages village emblem"></picture> <img src="https://skillicons.dev/icons?i=c,cpp,py,js,ts,rust,go&amp;theme=dark&amp;perline=8" alt="C, C++, Python, JavaScript, TypeScript, Rust, Go">
 
-</td>
-</tr>
-<tr><td colspan="3" height="18"></td></tr>
-<tr>
-<td width="49%" valign="top">
+### Frontend development & design
 
-**🗄️ Database Project**
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/village/walls-still.svg"><img src="assets/village/walls.svg" width="46" alt="Frontend development & design village emblem"></picture> <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,threejs,blender,figma&amp;theme=dark&amp;perline=8" alt="React.js, Next.js, Tailwind CSS, Three.js, Blender, Figma"> <img src="https://img.shields.io/badge/Framer%20Motion-7a465d?style=flat-square&amp;logo=framer&amp;logoColor=white" alt="Framer Motion">
 
-**Project Name**
+### Backend development
 
-A data-driven project focused on modeling, storage, and efficient retrieval.
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/village/eagle-still.svg"><img src="assets/village/eagle.svg" width="46" alt="Backend development village emblem"></picture> <img src="https://skillicons.dev/icons?i=nodejs,express,django,flask&amp;theme=dark&amp;perline=8" alt="Node.js, Express.js, Django, Flask">
 
-**What it does**
-- Schema design & normalization
-- Query optimization & indexing
-- Data migrations / seeding
+### Databases & messaging
 
-`PostgreSQL` `MongoDB` `SQL`
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/village/vault-still.svg"><img src="assets/village/vault.svg" width="46" alt="Databases & messaging village emblem"></picture> <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite,redis,kafka&amp;theme=dark&amp;perline=8" alt="PostgreSQL, MongoDB, MySQL, SQLite, Redis, Apache Kafka">
 
-<a href="#">
-<img src="https://img.shields.io/badge/-VIEW%20PROJECT-161b22?style=for-the-badge&logo=github&logoColor=58a6ff"/>
-</a>
+### Agentic AI & LLM tooling
 
-</td>
-<td width="2%"></td>
-<td width="49%" valign="top">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/village/air-defense-still.svg"><img src="assets/village/air-defense.svg" width="46" alt="Agentic AI & LLM tooling village emblem"></picture> <img src="https://img.shields.io/badge/LangGraph-514569?style=flat-square&amp;logo=langgraph&amp;logoColor=white" alt="LangGraph"> <img src="https://img.shields.io/badge/LangChain-514569?style=flat-square&amp;logo=langchain&amp;logoColor=white" alt="LangChain"> <img src="https://img.shields.io/badge/RAG-514569?style=flat-square" alt="RAG"> <img src="https://img.shields.io/badge/LLM%20orchestration-514569?style=flat-square" alt="LLM orchestration"> <img src="https://img.shields.io/badge/MCP-514569?style=flat-square&amp;logo=modelcontextprotocol&amp;logoColor=white" alt="MCP"> <img src="https://img.shields.io/badge/Neural%20networks-514569?style=flat-square" alt="Neural networks"> <img src="https://img.shields.io/badge/n8n-514569?style=flat-square&amp;logo=n8n&amp;logoColor=white" alt="n8n"> <img src="https://img.shields.io/badge/Evaluation%20%26%20guardrails-514569?style=flat-square" alt="Evaluation & guardrails">
 
-</td>
-</tr>
-</table>
+### Networking, systems & tools
 
-<br>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/village/workshop-still.svg"><img src="assets/village/workshop.svg" width="46" alt="Networking, systems & tools village emblem"></picture> <img src="https://skillicons.dev/icons?i=bash,linux,git,gitlab,github,docker,kubernetes,androidstudio&amp;theme=dark&amp;perline=8" alt="Shell scripting, Linux, Git, GitLab, GitHub, Docker, Kubernetes, Android Studio">
 
-<div align="center">
-<a href="https://github.com/Subhadip-Paul2006?tab=repositories">
-<img src="https://img.shields.io/badge/VIEW%20ALL%20PROJECTS-1f6feb?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</div>
+## Village Ledger
 
-<samp>$ cat ~/hackathons.log</samp>
+<img src="assets/village/github-stats.svg" width="830" alt="GitHub counts: public repositories, PRs opened and merged, public contributions, commits, and most-used language">
 
-**🏆 Hackathon Archive**
+[GitHub activity](https://github.com/Subhadip-Paul2006?tab=overview) · [Public repositories](https://github.com/Subhadip-Paul2006?tab=repositories) · [Stats methodology](docs/VILLAGE-STATS.md)
 
-7 Hackathons · Multiple builds · Lots of shipping under pressure
-
-<br>
+## Campfire
 
-```
-┌───────────────────────────────────────────────-─────────────┐
-│                     HACKATHON LOG                           │
-├──────────────────────────────────────────────-──────────────┤
-│                                                             │
-│  [01] ████████████████████████████████████                  │
-│       HackTropica 2k26                                      │
-│       Result  → FINALIST                                    │
-│       Project → Phygital Trace                              │
-│       Role    → ML Developer                                │
-│                                                             │
-│  [02] ████████████████████████████████████                  │
-│       TECHOVATIVE                                           │
-│       Result  → FINALIST                                    │
-│       Project → Offline Multimodal Rag                      │
-│       Role    → ML Developer                                │
-│                                                             │
-│  [03] ████████████████████████████████████                  │
-│       Code For Change 2.0                                   │
-│       Result  → FINALIST                                    │
-│       Project → NEETI AI                                    │
-│       Role    → ML Developer                                │
-│                                                             │
-│  [04] ████████████████████████████████████                  │
-│       Bharat Antariksh Hackathon                            │
-│       Result  → PARTICIPANT                                 │
-│       Project → Prithibi AI                                 │
-│                                                             │
-│  [05] ████████████████████████████████████                  │
-│       CITADLE 1.0                                           │
-│       Result  → Finalist                                    │
-│       Project → Dhristi AI                                  │
-│       Role    → Network Engineer                            │
-│                                                             │
-│  [06] ████████████████████████████████████                  │
-│       HACKATHON NAME                                        │
-│       Result  → Finalist                                    │
-│       Project → Dhristi AI                                  │
-│       Role    → Network Engineer                            │
-│                                                             │
-└────────────────────────────────────────────────────────────┘
-```
-
-<br>
-
-**🚀 Hackathon Philosophy**
-
-```
-IDEA
- ↓
-PROBLEM
- ↓
-ARCHITECTURE
- ↓
-BUILD
- ↓
-BREAK
- ↓
-FIX
- ↓
-DEMO
-```
+<img src="assets/village/village-footer.svg" width="830" alt="Build small. Test well. Share the work.">
 
-<samp>$ cat ~/tech-stack.json</samp>
+I'm up for collaborating on an automation workflow, untangling a data pipeline, or reviewing an issue that's hard to reproduce. [Say hello on LinkedIn](https://www.linkedin.com/in/subhadip-paul-758759427/).
 
-**🧠 Tech Arsenal**
-
-Languages
-<p align="center">
-<img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,kotlin&theme=dark&perline=6"/>
-</p>
-
-Web & Backend
-<p align="center">
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,django,flask,tailwind&theme=dark&perline=7"/>
-</p>
-
-Frontend / UI-UX
-<p align="center">
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-<img src="https://img.shields.io/badge/Framer_Motion-black?style=for-the-badge&logo=framer&logoColor=blue"/>
-<img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-</p>
-
-Databases
-<p align="center">
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite,redis&theme=dark&perline=5"/>
-</p>
-
-Agentic AI / LLM Tooling
-<p align="center">
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/RAG-black?style=for-the-badge&logo=databricks&logoColor=white"/>
-<img src="https://img.shields.io/badge/MCP-black?style=for-the-badge&logo=anthropic&logoColor=white"/>
-</p>
-
-Networking / Systems / Tools
-<p align="center">
-<img src="https://skillicons.dev/icons?i=linux,bash,git,github,docker,vscode&theme=dark&perline=6"/>
-</p>
-
-Data / ML
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python&theme=dark"/>
-</p>
-<p align="center">
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557A?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-</p>
-
-<samp>$ ./security-lab</samp>
-
-**🛡️ Security & Networking Lab**
-
-```
-┌──────────────────────────────────────────────────────┐
-│                 SECURITY LAB                         │
-├──────────────────────────────────────────────────────┤
-│                                                      │
-│  🔎 Network Scanning          [ EXPERIMENTING ]     │
-│  📡 Packet Analysis           [ EXPERIMENTING ]     │
-│  🔐 Authentication            [ LEARNING ]          │
-│  🧪 Security Utilities        [ BUILDING ]          │
-│  🌐 Network Programming       [ LEARNING ]          │
-│  🛡️ Defensive Tooling         [ BUILDING ]          │
-│                                                      │
-└──────────────────────────────────────────────────────┘
-```
-
-Small tools. Practical experiments. Stronger understanding.
-
-<samp>$ git log --stats</samp>
-
-**📊 GitHub Statistics**
-
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Subhadip-Paul2006&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&rank_icon=github" height="180"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Subhadip-Paul2006&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" height="180"/>
-</div>
-
-<br>
-
-<div align="center">
-<img src="https://streak-stats.demolab.com?user=Subhadip-Paul2006&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&dates=8b949e&sideNums=c9d1d9&currStreakNum=ffffff" width="75%"/>
-</div>
-
-<samp>$ git activity --graph</samp>
-
-**📈 Contribution Activity**
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Subhadip-Paul2006&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Timeline" width="96%"/>
-</div>
-
-<samp>$ ./contributions</samp>
-
-**🐍 Contribution Snake**
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/Subhadip-Paul2006/Subhadip-Paul2006/output/github-contribution-grid-snake-dark.svg" width="90%" alt="Contribution Snake"/>
-</div>
-
-<samp>$ neofetch</samp>
-
-<div align="center">
-
-```
-       .--.                 subhadip@github
-      |o_o |                -----------------
-      |:_/ |                OS        : Linux / Windows
-     //   \ \               Shell     : Bash
-    (|     | )              Editor    : VS Code
-   /'\_   _/`\              Focus     : Networking
-   \___)=(___/                        Databases
-                                       Machine Learning
-                                       Agentic AI
-                                       Security
-                                       Frontend / UI-UX
-                                       Systems
-```
-
-</div>
-
-<samp>$ cat ~/currently-building.md</samp>
-
-**🔭 Currently Building**
-
-```
-🌐 Networking
-   └─ Learning network programming, protocols and packet behaviour
-
-🗄️ Databases
-   └─ Designing schemas and optimizing queries for real workloads
-
-🤖 Machine Learning
-   └─ Building practical ML experiments and prediction systems
-
-🕸️ Agentic AI
-   └─ Building tool-using agents, RAG pipelines and multi-step workflows
-
-🛡️ Security
-   └─ Developing small defensive/security-focused utilities
-
-🎨 Frontend / UI-UX
-   └─ Crafting clean, responsive interfaces with careful interaction design
-
-⚙️ Software Engineering
-   └─ Improving backend architecture and system design
-
-🏆 Hackathons
-   └─ Turning ideas into working prototypes under time pressure
-```
-
-<samp>$ cat ~/roadmap.txt</samp>
-
-**🗺️ Learning Roadmap**
-
-```
-Networking
-    ↓
-Advanced Networking
-    ↓
-Network Security
-    ↓
-Security Engineering
-
-Databases
-    ↓
-Advanced Query Optimization
-    ↓
-Distributed Data Systems
-
-Machine Learning
-    ↓
-Deep Learning
-    ↓
-Applied ML Systems
-    ↓
-AI Engineering
-
-Agentic AI
-    ↓
-Multi-Agent Orchestration
-    ↓
-Production-Grade AI Systems
-
-Frontend / UI-UX
-    ↓
-Design Systems
-    ↓
-Advanced Motion & Interaction Design
-
-Software Engineering
-    ↓
-Backend Architecture
-    ↓
-Distributed Systems
-```
-
-<samp>$ echo $OPEN_TO</samp>
-
-**🤝 Open To**
-
-```
-✓ Open Source Collaboration
-✓ Hackathon Teams
-✓ Interesting Side Projects
-✓ Networking / Security Experiments
-✓ Database & Backend Design
-✓ Agentic AI / LLM Projects
-✓ Frontend / UI-UX Collaboration
-✓ ML Projects
-✓ Learning with other builders
-```
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:161b22,100:0d1117&height=120&section=footer&text=BUILD.%20LEARN.%20BREAK.%20REBUILD.&fontSize=28&fontColor=58a6ff&animation=fadeIn&fontAlignY=55"/>
-
-<br>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=14&pause=2000&color=8B949E&center=true&vCenter=true&width=700&lines=Exploring+systems+one+project+at+a+time.;Networking+%C3%97+Databases+%C3%97+ML+%C3%97+Agentic+AI;Security+%C3%97+Frontend+%2F+UI-UX;Always+building+something."/>
-
-<br><br>
-
-<a href="https://github.com/Subhadip-Paul2006">
-<img src="https://img.shields.io/badge/GitHub-Subhadip--Paul2006-161b22?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
+<sub>Fan-made village artwork, inspired by Clash of Clans. Not affiliated with Supercell.</sub>
