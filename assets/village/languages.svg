@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="130" viewBox="0 0 820 130" role="img">
+<title>LANGUAGE INVENTORY</title><desc>Share of GitHub Linguist bytes in owned public non-fork repositories</desc>
+<style>.reduced{display:none}@media(prefers-reduced-motion:reduce){.scout{display:none}.reduced{display:inline}}</style>
+<g font-family="system-ui,Segoe UI,sans-serif" fill="#fbebcb">
+<rect x="1" y="1" width="818" height="128" rx="16" fill="#191615" stroke="#5c4435" stroke-width="2"/>
+<rect x="21" y="21" width="5" height="42" rx="2" fill="#e5b96c" />
+<text x="36" y="40" font-size="22" font-weight="800" letter-spacing="1">LANGUAGE INVENTORY</text>
+<text x="36" y="60" font-size="13" fill="#c8b59c">Share of GitHub Linguist bytes in owned public non-fork repositories</text>
+<text x="36" y="104" font-size="15" fill="#c8b59c">Language shares populate after the first GitHub refresh.</text>
+</g></svg>
