@@ -6,99 +6,99 @@
 <rect x="21" y="21" width="5" height="42" rx="2" fill="#e5b96c" />
 <text x="36" y="40" font-size="22" font-weight="800" letter-spacing="1">LANGUAGE INVENTORY</text>
 <text x="36" y="60" font-size="13" fill="#c8b59c">Share of GitHub Linguist bytes in owned public non-fork repositories</text>
-<g><title>Python: 40.4%</title>
+<g><title>Python: 44.5%</title>
     <text x="24" y="100" font-size="13" >Python</text>
-    <text x="397" y="100" font-size="12" fill="#c8b59c" text-anchor="end">40.4%</text>
+    <text x="397" y="100" font-size="12" fill="#c8b59c" text-anchor="end">44.5%</text>
     <rect x="24" y="109" width="373" height="4" rx="2" fill="#28221e" />
-    <rect x="24" y="109" width="150.75" height="4" rx="2" fill="#3572A5" />
+    <rect x="24" y="109" width="166.06" height="4" rx="2" fill="#3572A5" />
     <g transform="translate(24 109)"><g class="scout">
-    <animateTransform attributeName="transform" type="translate" values="0 0;150.75 0;150.75 0;0 0" keyTimes="0;0.5;0.86;1" dur="3.6s" repeatCount="indefinite"/>
-    <path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#3572A5" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g><g class="reduced" transform="translate(150.75 0)"><path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#3572A5" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g></g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;166.06 0;166.06 0;0 0" keyTimes="0;0.5;0.86;1" dur="3.6s" repeatCount="indefinite"/>
+    <path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#3572A5" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g><g class="reduced" transform="translate(166.06 0)"><path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#3572A5" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g></g>
     </g>
-<g><title>TypeScript: 23.8%</title>
+<g><title>TypeScript: 22.2%</title>
     <text x="24" y="140" font-size="13" >TypeScript</text>
-    <text x="397" y="140" font-size="12" fill="#c8b59c" text-anchor="end">23.8%</text>
+    <text x="397" y="140" font-size="12" fill="#c8b59c" text-anchor="end">22.2%</text>
     <rect x="24" y="149" width="373" height="4" rx="2" fill="#28221e" />
-    <rect x="24" y="149" width="88.96" height="4" rx="2" fill="#3178c6" />
+    <rect x="24" y="149" width="82.76" height="4" rx="2" fill="#3178c6" />
     <g transform="translate(24 149)"><g class="scout">
-    <animateTransform attributeName="transform" type="translate" values="0 0;88.96 0;88.96 0;0 0" keyTimes="0;0.5;0.86;1" dur="3.8000000000000003s" repeatCount="indefinite"/>
-    <path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#3178c6" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g><g class="reduced" transform="translate(88.96 0)"><path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#3178c6" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g></g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;82.76 0;82.76 0;0 0" keyTimes="0;0.5;0.86;1" dur="3.8000000000000003s" repeatCount="indefinite"/>
+    <path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#3178c6" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g><g class="reduced" transform="translate(82.76 0)"><path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#3178c6" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g></g>
     </g>
-<g><title>JavaScript: 21.3%</title>
+<g><title>JavaScript: 19.8%</title>
     <text x="24" y="180" font-size="13" >JavaScript</text>
-    <text x="397" y="180" font-size="12" fill="#c8b59c" text-anchor="end">21.3%</text>
+    <text x="397" y="180" font-size="12" fill="#c8b59c" text-anchor="end">19.8%</text>
     <rect x="24" y="189" width="373" height="4" rx="2" fill="#28221e" />
-    <rect x="24" y="189" width="79.48" height="4" rx="2" fill="#f1e05a" />
+    <rect x="24" y="189" width="73.95" height="4" rx="2" fill="#f1e05a" />
     <g transform="translate(24 189)"><g class="scout">
-    <animateTransform attributeName="transform" type="translate" values="0 0;79.48 0;79.48 0;0 0" keyTimes="0;0.5;0.86;1" dur="4s" repeatCount="indefinite"/>
-    <path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#f1e05a" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g><g class="reduced" transform="translate(79.48 0)"><path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#f1e05a" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g></g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;73.95 0;73.95 0;0 0" keyTimes="0;0.5;0.86;1" dur="4s" repeatCount="indefinite"/>
+    <path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#f1e05a" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g><g class="reduced" transform="translate(73.95 0)"><path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#f1e05a" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g></g>
     </g>
-<g><title>HTML: 5.8%</title>
+<g><title>HTML: 5.4%</title>
     <text x="24" y="220" font-size="13" >HTML</text>
-    <text x="397" y="220" font-size="12" fill="#c8b59c" text-anchor="end">5.8%</text>
+    <text x="397" y="220" font-size="12" fill="#c8b59c" text-anchor="end">5.4%</text>
     <rect x="24" y="229" width="373" height="4" rx="2" fill="#28221e" />
-    <rect x="24" y="229" width="21.46" height="4" rx="2" fill="#e34c26" />
+    <rect x="24" y="229" width="19.96" height="4" rx="2" fill="#e34c26" />
     <g transform="translate(24 229)"><g class="scout">
-    <animateTransform attributeName="transform" type="translate" values="0 0;21.46 0;21.46 0;0 0" keyTimes="0;0.5;0.86;1" dur="4.2s" repeatCount="indefinite"/>
-    <path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#e34c26" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g><g class="reduced" transform="translate(21.46 0)"><path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#e34c26" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g></g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;19.96 0;19.96 0;0 0" keyTimes="0;0.5;0.86;1" dur="4.2s" repeatCount="indefinite"/>
+    <path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#e34c26" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g><g class="reduced" transform="translate(19.96 0)"><path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#e34c26" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g></g>
     </g>
-<g><title>Rust: 4.4%</title>
+<g><title>Rust: 4.1%</title>
     <text x="24" y="260" font-size="13" >Rust</text>
-    <text x="397" y="260" font-size="12" fill="#c8b59c" text-anchor="end">4.4%</text>
+    <text x="397" y="260" font-size="12" fill="#c8b59c" text-anchor="end">4.1%</text>
     <rect x="24" y="269" width="373" height="4" rx="2" fill="#28221e" />
-    <rect x="24" y="269" width="16.55" height="4" rx="2" fill="#dea584" />
+    <rect x="24" y="269" width="15.4" height="4" rx="2" fill="#dea584" />
     <g transform="translate(24 269)"><g class="scout">
-    <animateTransform attributeName="transform" type="translate" values="0 0;16.55 0;16.55 0;0 0" keyTimes="0;0.5;0.86;1" dur="4.4s" repeatCount="indefinite"/>
-    <path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#dea584" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g><g class="reduced" transform="translate(16.55 0)"><path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#dea584" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g></g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;15.4 0;15.4 0;0 0" keyTimes="0;0.5;0.86;1" dur="4.4s" repeatCount="indefinite"/>
+    <path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#dea584" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g><g class="reduced" transform="translate(15.4 0)"><path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#dea584" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g></g>
     </g>
 <g><title>CSS: 1.2%</title>
     <text x="24" y="300" font-size="13" >CSS</text>
     <text x="397" y="300" font-size="12" fill="#c8b59c" text-anchor="end">1.2%</text>
     <rect x="24" y="309" width="373" height="4" rx="2" fill="#28221e" />
-    <rect x="24" y="309" width="4.66" height="4" rx="2" fill="#663399" />
+    <rect x="24" y="309" width="4.34" height="4" rx="2" fill="#663399" />
     <g transform="translate(24 309)"><g class="scout">
-    <animateTransform attributeName="transform" type="translate" values="0 0;4.66 0;4.66 0;0 0" keyTimes="0;0.5;0.86;1" dur="3.6s" repeatCount="indefinite"/>
-    <path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#663399" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g><g class="reduced" transform="translate(4.66 0)"><path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#663399" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g></g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;4.34 0;4.34 0;0 0" keyTimes="0;0.5;0.86;1" dur="3.6s" repeatCount="indefinite"/>
+    <path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#663399" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g><g class="reduced" transform="translate(4.34 0)"><path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#663399" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g></g>
     </g>
-<g><title>Kotlin: 1.0%</title>
+<g><title>Kotlin: 0.9%</title>
     <text x="24" y="340" font-size="13" >Kotlin</text>
-    <text x="397" y="340" font-size="12" fill="#c8b59c" text-anchor="end">1.0%</text>
+    <text x="397" y="340" font-size="12" fill="#c8b59c" text-anchor="end">0.9%</text>
     <rect x="24" y="349" width="373" height="4" rx="2" fill="#28221e" />
-    <rect x="24" y="349" width="3.59" height="4" rx="2" fill="#A97BFF" />
+    <rect x="24" y="349" width="3.34" height="4" rx="2" fill="#A97BFF" />
     <g transform="translate(24 349)"><g class="scout">
-    <animateTransform attributeName="transform" type="translate" values="0 0;3.59 0;3.59 0;0 0" keyTimes="0;0.5;0.86;1" dur="3.8000000000000003s" repeatCount="indefinite"/>
-    <path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#A97BFF" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g><g class="reduced" transform="translate(3.59 0)"><path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#A97BFF" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g></g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;3.34 0;3.34 0;0 0" keyTimes="0;0.5;0.86;1" dur="3.8000000000000003s" repeatCount="indefinite"/>
+    <path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#A97BFF" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g><g class="reduced" transform="translate(3.34 0)"><path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#A97BFF" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g></g>
     </g>
 <g><title>C: 0.5%</title>
     <text x="24" y="380" font-size="13" >C</text>
     <text x="397" y="380" font-size="12" fill="#c8b59c" text-anchor="end">0.5%</text>
     <rect x="24" y="389" width="373" height="4" rx="2" fill="#28221e" />
-    <rect x="24" y="389" width="2.03" height="4" rx="2" fill="#555555" />
+    <rect x="24" y="389" width="1.89" height="4" rx="2" fill="#555555" />
     <g transform="translate(24 389)"><g class="scout">
-    <animateTransform attributeName="transform" type="translate" values="0 0;2.03 0;2.03 0;0 0" keyTimes="0;0.5;0.86;1" dur="4s" repeatCount="indefinite"/>
-    <path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#555555" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g><g class="reduced" transform="translate(2.03 0)"><path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#555555" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g></g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;1.89 0;1.89 0;0 0" keyTimes="0;0.5;0.86;1" dur="4s" repeatCount="indefinite"/>
+    <path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#555555" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g><g class="reduced" transform="translate(1.89 0)"><path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#555555" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g></g>
     </g>
-<g><title>Dart: 0.4%</title>
+<g><title>Dart: 0.3%</title>
     <text x="24" y="420" font-size="13" >Dart</text>
-    <text x="397" y="420" font-size="12" fill="#c8b59c" text-anchor="end">0.4%</text>
+    <text x="397" y="420" font-size="12" fill="#c8b59c" text-anchor="end">0.3%</text>
     <rect x="24" y="429" width="373" height="4" rx="2" fill="#28221e" />
-    <rect x="24" y="429" width="1.36" height="4" rx="2" fill="#00B4AB" />
+    <rect x="24" y="429" width="1.26" height="4" rx="2" fill="#00B4AB" />
     <g transform="translate(24 429)"><g class="scout">
-    <animateTransform attributeName="transform" type="translate" values="0 0;1.36 0;1.36 0;0 0" keyTimes="0;0.5;0.86;1" dur="4.2s" repeatCount="indefinite"/>
-    <path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#00B4AB" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g><g class="reduced" transform="translate(1.36 0)"><path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#00B4AB" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g></g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;1.26 0;1.26 0;0 0" keyTimes="0;0.5;0.86;1" dur="4.2s" repeatCount="indefinite"/>
+    <path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#00B4AB" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g><g class="reduced" transform="translate(1.26 0)"><path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#00B4AB" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g></g>
     </g>
 <g><title>PowerShell: 0.3%</title>
     <text x="24" y="460" font-size="13" >PowerShell</text>
     <text x="397" y="460" font-size="12" fill="#c8b59c" text-anchor="end">0.3%</text>
     <rect x="24" y="469" width="373" height="4" rx="2" fill="#28221e" />
-    <rect x="24" y="469" width="1.04" height="4" rx="2" fill="#012456" />
+    <rect x="24" y="469" width="1" height="4" rx="2" fill="#012456" />
     <g transform="translate(24 469)"><g class="scout">
-    <animateTransform attributeName="transform" type="translate" values="0 0;1.04 0;1.04 0;0 0" keyTimes="0;0.5;0.86;1" dur="4.4s" repeatCount="indefinite"/>
-    <path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#012456" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g><g class="reduced" transform="translate(1.04 0)"><path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#012456" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g></g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;1 0;1 0;0 0" keyTimes="0;0.5;0.86;1" dur="4.4s" repeatCount="indefinite"/>
+    <path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#012456" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g><g class="reduced" transform="translate(1 0)"><path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#012456" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g></g>
     </g>
-<g><title>C++: 0.3%</title>
+<g><title>C++: 0.2%</title>
     <text x="24" y="500" font-size="13" >C++</text>
-    <text x="397" y="500" font-size="12" fill="#c8b59c" text-anchor="end">0.3%</text>
+    <text x="397" y="500" font-size="12" fill="#c8b59c" text-anchor="end">0.2%</text>
     <rect x="24" y="509" width="373" height="4" rx="2" fill="#28221e" />
     <rect x="24" y="509" width="1" height="4" rx="2" fill="#f34b7d" />
     <g transform="translate(24 509)"><g class="scout">
@@ -114,41 +114,41 @@
     <animateTransform attributeName="transform" type="translate" values="0 0;1 0;1 0;0 0" keyTimes="0;0.5;0.86;1" dur="3.8000000000000003s" repeatCount="indefinite"/>
     <path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#336790" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g><g class="reduced" transform="translate(1 0)"><path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#336790" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g></g>
     </g>
-<g><title>Go: 0.1%</title>
+<g><title>Go: &lt;0.1%</title>
     <text x="418" y="100" font-size="13" >Go</text>
-    <text x="791" y="100" font-size="12" fill="#c8b59c" text-anchor="end">0.1%</text>
+    <text x="791" y="100" font-size="12" fill="#c8b59c" text-anchor="end">&lt;0.1%</text>
     <rect x="418" y="109" width="373" height="4" rx="2" fill="#28221e" />
     <rect x="418" y="109" width="1" height="4" rx="2" fill="#00ADD8" />
     <g transform="translate(418 109)"><g class="scout">
     <animateTransform attributeName="transform" type="translate" values="0 0;1 0;1 0;0 0" keyTimes="0;0.5;0.86;1" dur="4s" repeatCount="indefinite"/>
     <path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#00ADD8" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g><g class="reduced" transform="translate(1 0)"><path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#00ADD8" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g></g>
     </g>
-<g><title>Shell: &lt;0.1%</title>
-    <text x="418" y="140" font-size="13" >Shell</text>
+<g><title>Jinja: &lt;0.1%</title>
+    <text x="418" y="140" font-size="13" >Jinja</text>
     <text x="791" y="140" font-size="12" fill="#c8b59c" text-anchor="end">&lt;0.1%</text>
     <rect x="418" y="149" width="373" height="4" rx="2" fill="#28221e" />
-    <rect x="418" y="149" width="1" height="4" rx="2" fill="#89e051" />
+    <rect x="418" y="149" width="1" height="4" rx="2" fill="#a52a22" />
     <g transform="translate(418 149)"><g class="scout">
     <animateTransform attributeName="transform" type="translate" values="0 0;1 0;1 0;0 0" keyTimes="0;0.5;0.86;1" dur="4.2s" repeatCount="indefinite"/>
+    <path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#a52a22" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g><g class="reduced" transform="translate(1 0)"><path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#a52a22" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g></g>
+    </g>
+<g><title>Shell: &lt;0.1%</title>
+    <text x="418" y="180" font-size="13" >Shell</text>
+    <text x="791" y="180" font-size="12" fill="#c8b59c" text-anchor="end">&lt;0.1%</text>
+    <rect x="418" y="189" width="373" height="4" rx="2" fill="#28221e" />
+    <rect x="418" y="189" width="1" height="4" rx="2" fill="#89e051" />
+    <g transform="translate(418 189)"><g class="scout">
+    <animateTransform attributeName="transform" type="translate" values="0 0;1 0;1 0;0 0" keyTimes="0;0.5;0.86;1" dur="4.4s" repeatCount="indefinite"/>
     <path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#89e051" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g><g class="reduced" transform="translate(1 0)"><path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#89e051" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g></g>
     </g>
 <g><title>CMake: &lt;0.1%</title>
-    <text x="418" y="180" font-size="13" >CMake</text>
-    <text x="791" y="180" font-size="12" fill="#c8b59c" text-anchor="end">&lt;0.1%</text>
-    <rect x="418" y="189" width="373" height="4" rx="2" fill="#28221e" />
-    <rect x="418" y="189" width="1" height="4" rx="2" fill="#DA3434" />
-    <g transform="translate(418 189)"><g class="scout">
-    <animateTransform attributeName="transform" type="translate" values="0 0;1 0;1 0;0 0" keyTimes="0;0.5;0.86;1" dur="4.4s" repeatCount="indefinite"/>
-    <path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#DA3434" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g><g class="reduced" transform="translate(1 0)"><path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#DA3434" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g></g>
-    </g>
-<g><title>Jinja: &lt;0.1%</title>
-    <text x="418" y="220" font-size="13" >Jinja</text>
+    <text x="418" y="220" font-size="13" >CMake</text>
     <text x="791" y="220" font-size="12" fill="#c8b59c" text-anchor="end">&lt;0.1%</text>
     <rect x="418" y="229" width="373" height="4" rx="2" fill="#28221e" />
-    <rect x="418" y="229" width="1" height="4" rx="2" fill="#a52a22" />
+    <rect x="418" y="229" width="1" height="4" rx="2" fill="#DA3434" />
     <g transform="translate(418 229)"><g class="scout">
     <animateTransform attributeName="transform" type="translate" values="0 0;1 0;1 0;0 0" keyTimes="0;0.5;0.86;1" dur="3.6s" repeatCount="indefinite"/>
-    <path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#a52a22" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g><g class="reduced" transform="translate(1 0)"><path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#a52a22" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g></g>
+    <path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#DA3434" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g><g class="reduced" transform="translate(1 0)"><path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#DA3434" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g></g>
     </g>
 <g><title>Java: &lt;0.1%</title>
     <text x="418" y="260" font-size="13" >Java</text>
@@ -186,23 +186,23 @@
     <animateTransform attributeName="transform" type="translate" values="0 0;1 0;1 0;0 0" keyTimes="0;0.5;0.86;1" dur="4.4s" repeatCount="indefinite"/>
     <path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#adb2cb" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g><g class="reduced" transform="translate(1 0)"><path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#adb2cb" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g></g>
     </g>
-<g><title>Swift: &lt;0.1%</title>
-    <text x="418" y="420" font-size="13" >Swift</text>
+<g><title>Makefile: &lt;0.1%</title>
+    <text x="418" y="420" font-size="13" >Makefile</text>
     <text x="791" y="420" font-size="12" fill="#c8b59c" text-anchor="end">&lt;0.1%</text>
     <rect x="418" y="429" width="373" height="4" rx="2" fill="#28221e" />
-    <rect x="418" y="429" width="1" height="4" rx="2" fill="#F05138" />
+    <rect x="418" y="429" width="1" height="4" rx="2" fill="#427819" />
     <g transform="translate(418 429)"><g class="scout">
     <animateTransform attributeName="transform" type="translate" values="0 0;1 0;1 0;0 0" keyTimes="0;0.5;0.86;1" dur="3.6s" repeatCount="indefinite"/>
-    <path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#F05138" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g><g class="reduced" transform="translate(1 0)"><path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#F05138" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g></g>
+    <path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#427819" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g><g class="reduced" transform="translate(1 0)"><path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#427819" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g></g>
     </g>
-<g><title>Makefile: &lt;0.1%</title>
-    <text x="418" y="460" font-size="13" >Makefile</text>
+<g><title>Swift: &lt;0.1%</title>
+    <text x="418" y="460" font-size="13" >Swift</text>
     <text x="791" y="460" font-size="12" fill="#c8b59c" text-anchor="end">&lt;0.1%</text>
     <rect x="418" y="469" width="373" height="4" rx="2" fill="#28221e" />
-    <rect x="418" y="469" width="1" height="4" rx="2" fill="#427819" />
+    <rect x="418" y="469" width="1" height="4" rx="2" fill="#F05138" />
     <g transform="translate(418 469)"><g class="scout">
     <animateTransform attributeName="transform" type="translate" values="0 0;1 0;1 0;0 0" keyTimes="0;0.5;0.86;1" dur="3.8000000000000003s" repeatCount="indefinite"/>
-    <path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#427819" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g><g class="reduced" transform="translate(1 0)"><path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#427819" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g></g>
+    <path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#F05138" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g><g class="reduced" transform="translate(1 0)"><path d="M-5,0 v-3 l2,-2 h6 l2,2 v3 z" fill="#F05138" stroke="#fbebcb" stroke-width="1"/><path d="M-3,-5 v-3 h6 v3 m-4,2 h2" fill="none" stroke="#fbebcb" stroke-width="1"/></g></g>
     </g>
 <g><title>Batchfile: &lt;0.1%</title>
     <text x="418" y="500" font-size="13" >Batchfile</text>
