@@ -6,10 +6,10 @@
 <rect x="21" y="21" width="5" height="42" rx="2" fill="#e5b96c" />
 <text x="36" y="40" font-size="22" font-weight="800" letter-spacing="1">VILLAGE SCOREBOARD</text>
 <text x="36" y="60" font-size="13" fill="#c8b59c">Public GitHub activity · forks only included in repo count</text>
-<rect x="22" y="80" width="247" height="65" rx="10" fill="#28221e" stroke="#5c4435"/><text x="37" y="103" font-size="13" fill="#c8b59c">Contributions · last year</text><text x="37" y="128" font-size="24" font-weight="800" fill="#e5b96c">2,752</text>
-<rect x="286" y="80" width="247" height="65" rx="10" fill="#28221e" stroke="#5c4435"/><text x="301" y="103" font-size="13" fill="#c8b59c">Commits · last year</text><text x="301" y="128" font-size="24" font-weight="800" fill="#e5b96c">2,442</text>
+<rect x="22" y="80" width="247" height="65" rx="10" fill="#28221e" stroke="#5c4435"/><text x="37" y="103" font-size="13" fill="#c8b59c">Contributions · last year</text><text x="37" y="128" font-size="24" font-weight="800" fill="#e5b96c">2,767</text>
+<rect x="286" y="80" width="247" height="65" rx="10" fill="#28221e" stroke="#5c4435"/><text x="301" y="103" font-size="13" fill="#c8b59c">Commits · last year</text><text x="301" y="128" font-size="24" font-weight="800" fill="#e5b96c">2,457</text>
 <rect x="550" y="80" width="247" height="65" rx="10" fill="#28221e" stroke="#5c4435"/><text x="565" y="103" font-size="13" fill="#c8b59c">Public repos · including forks</text><text x="565" y="128" font-size="24" font-weight="800" fill="#e5b96c">103</text>
 <rect x="22" y="153" width="247" height="65" rx="10" fill="#28221e" stroke="#5c4435"/><text x="37" y="176" font-size="13" fill="#c8b59c">Public PRs opened · all time</text><text x="37" y="201" font-size="24" font-weight="800" fill="#e5b96c">223</text>
-<rect x="286" y="153" width="247" height="65" rx="10" fill="#28221e" stroke="#5c4435"/><text x="301" y="176" font-size="13" fill="#c8b59c">Public PRs merged · all time</text><text x="301" y="201" font-size="24" font-weight="800" fill="#e5b96c">145</text>
+<rect x="286" y="153" width="247" height="65" rx="10" fill="#28221e" stroke="#5c4435"/><text x="301" y="176" font-size="13" fill="#c8b59c">Public PRs merged · all time</text><text x="301" y="201" font-size="24" font-weight="800" fill="#e5b96c">150</text>
 <rect x="550" y="153" width="247" height="65" rx="10" fill="#28221e" stroke="#5c4435"/><text x="565" y="176" font-size="13" fill="#c8b59c">Most-used language · by bytes</text><text x="565" y="201" font-size="24" font-weight="800" fill="#e5b96c">Python</text>
 </g></svg>
